@@ -84,19 +84,26 @@
   .tli .t{font-size:12.5px; font-weight:700; color:var(--green-2); font-variant-numeric:tabular-nums}
   .tli .d{font-size:13px; color:var(--ink-2); line-height:1.55}
 
-  /* 店铺卡 */
-  .shop{padding:0; overflow:hidden}
-  .shop .body{padding:13px 14px 6px}
-  /* 图片：不裁剪、不缩放，按原始比例整张显示 */
-  .gallery{background:#EDE9E1}
+  /* 店铺卡：四家用不同底色 + 左侧粗色条区分 */
+  .shop{padding:0; overflow:hidden; border-width:1px; border-left-width:6px}
+  .shop .body{padding:13px 14px 14px}
+  .shop--nz{background:#F2F8F3; border-color:#CFE4D5; border-left-color:#2F6B4F}
+  .shop--rj{background:#FCF6EC; border-color:#EDDDC3; border-left-color:#B45309}
+  .shop--gs{background:#F1F6FB; border-color:#CFDEEC; border-left-color:#1D4E89}
+  .shop--cp{background:#FBF3F6; border-color:#E9D2DB; border-left-color:#9D2F55}
+  .shop--nz h3{color:#2F6B4F}
+  .shop--rj h3{color:#A44A08}
+  .shop--gs h3{color:#1D4E89}
+  .shop--cp h3{color:#9D2F55}
+  /* 图片：不裁剪，按原始比例整张显示 */
+  .gallery{background:transparent; border-radius:10px; overflow:hidden; border:1px solid rgba(0,0,0,.06)}
   .gallery figure{margin:0; position:relative}
   .gallery img{display:block; width:100%; height:auto; background:#EDE9E1}
-  .gallery figcaption{font-size:11.5px; color:var(--ink-3); padding:7px 12px; background:#fff;
-    border-bottom:1px solid var(--line-2)}
-  .shop h3{margin:0 0 2px; font-size:16px}
+  .gallery figcaption{font-size:11.5px; color:var(--ink-3); padding:7px 12px; background:rgba(255,255,255,.75)}
+  .shop h3{margin:0 0 2px; font-size:17px}
   .shop .meta{font-size:12px; color:var(--ink-3); margin-bottom:8px}
   .pgrid{display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin:10px 0 6px}
-  .pgrid .p{background:#FAF8F3; border-radius:9px; padding:8px 6px; text-align:center}
+  .pgrid .p{background:rgba(255,255,255,.75); border-radius:9px; padding:8px 6px; text-align:center}
   .pgrid .p .k{font-size:10.5px; color:var(--ink-3)}
   .pgrid .p .v{font-size:14.5px; font-weight:700; margin-top:1px}
   .flag{display:inline-block; font-size:11px; padding:2px 8px; border-radius:6px; margin-top:6px}
@@ -104,10 +111,11 @@
   .flag.warn{background:var(--amber-soft); color:var(--amber)}
   .flag.bad{background:var(--red-soft); color:var(--red)}
   .src{font-size:10.5px; color:#A9B3AC; margin-top:8px; line-height:1.5}
-  /* 菜单 + 菜品图 */
-  .menu{margin-top:12px; border-top:1px dashed var(--line); padding-top:10px}
+  /* 菜单价目 + 环境 + 菜单拼图 */
+  .menu{margin-top:12px; border-top:1px dashed rgba(0,0,0,.10); padding-top:10px}
   .menu h4{margin:0 0 7px; font-size:12.5px; color:var(--ink-2); letter-spacing:.02em}
-  .menu table{font-size:12px}
+  .menu h4.mt{margin-top:16px}
+  .menu table{font-size:12px; background:rgba(255,255,255,.7); border-radius:8px}
   .menu th, .menu td{padding:6px 8px}
   .menu .sum{margin-top:8px; font-size:12px; color:var(--ink-2); line-height:1.6}
   .menu .sum b{color:var(--ink-1)}
@@ -216,8 +224,8 @@
   <section>
     <div class="sechead"><span class="no">01</span><h2>上山路线</h2><span class="hint">主峰 295 m</span></div>
 
-    <div class="card opt" data-group="route" data-value="台阶上、西线下" data-label="台阶上、西线下（6.65 km）">
-      <div class="rtitle"><h3>方案 B · 台阶上、西线下</h3><span class="tag">推荐</span></div>
+    <div class="card">
+      <div class="rtitle"><h3>台阶上、西线下</h3><span class="tag">已定</span></div>
       <p class="rdesc">上山走台阶求快，下山走西线缓坡不费膝盖，上下不同路。</p>
       <div class="row"><span class="k">总距离 / 爬升</span><span class="v">6.65 km · +250 m</span></div>
       <div class="row"><span class="k">上山</span><span class="v">台阶 1.82 km · 55 分钟</span></div>
@@ -235,32 +243,13 @@
       <div class="tli key"><div class="t">17:45</div><div class="d">取到车，出发去饭店</div></div>
       <div class="tli"><div class="t">18:30</div><div class="d">开饭（时间可另选，见 03）</div></div>
     </div>
-
-    <div class="card opt" data-group="route" data-value="台阶往返" data-label="台阶往返（3.97 km）">
-      <div class="rtitle"><h3>方案 A · 台阶往返</h3><span class="tag gray">备选</span></div>
-      <p class="rdesc">原路上下，最短最快，适合体力弱、膝盖不好的同事。</p>
-      <div class="row"><span class="k">总距离</span><span class="v">3.97 km</span></div>
-      <div class="row"><span class="k">用时</span><span class="v">约 2 小时</span></div>
-      <div class="row"><span class="k">说明</span><span class="v">可分批：走 A 线的在东门等</span></div>
-    </div>
-
-    <div class="card">
-      <div class="rtitle"><h3>方案 C · 大环线</h3><span class="tag gray">不建议 20 人走</span></div>
-      <div class="row"><span class="k">总距离</span><span class="v bad">12.09 km · 4–5 小时</span></div>
-      <div class="row"><span class="k">说明</span><span class="v">小红书上的「十多公里」就是这条，只适合 3–5 人小分队</span></div>
-    </div>
   </section>
 
   <!-- 02 饭店 -->
   <section>
-    <div class="sechead"><span class="no">02</span><h2>晚餐饭店</h2><span class="hint">均 1 间可坐 20 人</span></div>
+    <div class="sechead"><span class="no">02</span><h2>晚餐饭店</h2><span class="hint">四家都有独立包间</span></div>
 
-    <figure class="menuboard"><a href="img/env-4up.jpg" target="_blank" rel="noopener"><img src="img/env-4up.jpg" alt="四家包间横向对比（同一比例；点开可放大看桌面大小和椅子密度）" loading="lazy" decoding="async"></a><figcaption>四家包间横向对比（同一比例；点开可放大看桌面大小和椅子密度） · <b>点图看大图</b></figcaption></figure>
-
-    <div class="card shop opt" data-group="shop" data-value="黄山鲁农庄" data-label="黄山鲁农庄（人均 87）">
-      <div class="gallery">
-      <figure><img src="img/env-nz.jpg" alt="农庄三间包间：A+B 打通后是一间 20 人，C 间 10–12 人" loading="lazy" decoding="async"><figcaption>农庄三间包间：A+B 打通后是一间 20 人，C 间 10–12 人</figcaption></figure>
-      </div>
+    <div class="card shop shop--nz opt" data-group="shop" data-value="黄山鲁农庄" data-label="黄山鲁农庄（人均 87）">
       <div class="body">
         <h3>黄山鲁农庄</h3>
         <div class="meta">顺德/横县农家菜 · 九王庙村石抖街 49 号 102 铺</div>
@@ -269,7 +258,7 @@
           <div class="p"><div class="k">车程</div><div class="v">4 分钟</div></div>
           <div class="p"><div class="k">人均</div><div class="v">87 元</div></div>
         </div>
-        <div class="row"><span class="k">包间</span><span class="v ok">1 间可坐 20 人（门洞打通）</span></div>
+        <div class="row"><span class="k">包间</span><span class="v ok">1 间包间 14–16 人，20 人加一桌</span></div>
         <div class="row"><span class="k">招牌</span><span class="v">牛蹄焖鹅 188、黄山鲁烧鸡 68</span></div>
         <div class="row"><span class="k">停车</span><span class="v warn">院内可停，车位待确认</span></div>
         <div class="flag ok">离山脚最近 · 明码标价 · 预算最省</div>
@@ -287,16 +276,18 @@
           </tbody>
           </table>
           <div class="sum">整桌参考：<b>经济型 ≈ 1,750 元（人均 87）</b>；体面型 ≈ 2,040 元（人均 102）。全部明码标价。</div>
+          <h4 class="mt">饭店环境</h4>
+          <div class="gallery">
+      <figure><a href="img/nz-room-1.jpg" target="_blank" rel="noopener"><img src="img/nz-room-1.jpg" alt="包间：14–16 人圆桌，大理石转盘、皮椅、双电磁炉" loading="lazy" decoding="async"></a><figcaption>包间：14–16 人圆桌，大理石转盘、皮椅、双电磁炉</figcaption></figure>
+      </div>
+          <h4 class="mt">菜单实物</h4>
         <figure class="menuboard"><a href="img/menu-nz.jpg" target="_blank" rel="noopener"><img src="img/menu-nz.jpg" alt="菜单牌实拍（店内价目，部分菜品带图；原图是横拍的，已摆正）" loading="lazy" decoding="async"></a><figcaption>菜单牌实拍（店内价目，部分菜品带图；原图是横拍的，已摆正） · <b>点图看大图</b>（可双指放大）</figcaption></figure>
         </div>
         
       </div>
     </div>
 
-    <div class="card shop opt" data-group="shop" data-value="榕记南沙店" data-label="榕记南沙店（人均 100–150）">
-      <div class="gallery">
-      <figure><img src="img/rj-room-1.jpg" alt="包间：大圆桌带转盘，落地窗，墙上是仙鹤山水壁画" loading="lazy" decoding="async"><figcaption>包间：大圆桌带转盘，落地窗，墙上是仙鹤山水壁画</figcaption></figure>
-      </div>
+    <div class="card shop shop--rj opt" data-group="shop" data-value="榕记南沙店" data-label="榕记南沙店（人均 100–150）">
       <div class="body">
         <h3>榕记南沙店</h3>
         <div class="meta">粤菜 · 烧腊 · 啫煲 · 港前大道南 123 号 102 房（蒲洲广场）</div>
@@ -324,16 +315,18 @@
           </tbody>
           </table>
           <div class="sum">整桌参考：<b>经济型 ≈ 1,994 元（人均 100）</b>；体面型 ≈ 3,009 元（人均 150）。房间茶位 10 元/位另计。</div>
+          <h4 class="mt">饭店环境</h4>
+          <div class="gallery">
+      <figure><a href="img/rj-room-1.jpg" target="_blank" rel="noopener"><img src="img/rj-room-1.jpg" alt="包间：大圆桌带转盘，落地窗，墙上是仙鹤山水壁画" loading="lazy" decoding="async"></a><figcaption>包间：大圆桌带转盘，落地窗，墙上是仙鹤山水壁画</figcaption></figure>
+      </div>
+          <h4 class="mt">菜单实物</h4>
         <figure class="menuboard"><a href="img/menu-rj.jpg" target="_blank" rel="noopener"><img src="img/menu-rj.jpg" alt="招牌菜拼图：每格是一道菜，图上、菜名与价格在下" loading="lazy" decoding="async"></a><figcaption>招牌菜拼图：每格是一道菜，图上、菜名与价格在下 · <b>点图看大图</b>（可双指放大）</figcaption></figure>
         </div>
         
       </div>
     </div>
 
-    <div class="card shop opt" data-group="shop" data-value="锅上蒸·进港店" data-label="锅上蒸·进港店（人均 82–230）">
-      <div class="gallery">
-      <figure><img src="img/gs-room-1.jpg" alt="包间：一大圆桌带转盘，背景墙是山水画，顶上一圈中式吊灯" loading="lazy" decoding="async"><figcaption>包间：一大圆桌带转盘，背景墙是山水画，顶上一圈中式吊灯</figcaption></figure>
-      </div>
+    <div class="card shop shop--gs opt" data-group="shop" data-value="锅上蒸·进港店" data-label="锅上蒸·进港店（人均 82–230）">
       <div class="body">
         <h3>锅上蒸 · 进港店</h3>
         <div class="meta">石锅蒸汽海鲜 + 烧烤 · 进港大道 581 号时代维港</div>
@@ -359,16 +352,18 @@
           </tbody>
           </table>
           <div class="sum">整桌参考：<b>经济型 ≈ 1,632 元（人均 82）</b>；加海鲜 ≈ 2,742 元起。海鲜时价，必须让店家先报总价。</div>
+          <h4 class="mt">饭店环境</h4>
+          <div class="gallery">
+      <figure><a href="img/gs-room-1.jpg" target="_blank" rel="noopener"><img src="img/gs-room-1.jpg" alt="包间：一大圆桌带转盘，背景墙是山水画，顶上一圈中式吊灯" loading="lazy" decoding="async"></a><figcaption>包间：一大圆桌带转盘，背景墙是山水画，顶上一圈中式吊灯</figcaption></figure>
+      </div>
+          <h4 class="mt">菜单实物</h4>
         <figure class="menuboard"><a href="img/menu-gs.jpg" target="_blank" rel="noopener"><img src="img/menu-gs.jpg" alt="招牌菜拼图：每格是一道菜，图上、菜名与价格在下" loading="lazy" decoding="async"></a><figcaption>招牌菜拼图：每格是一道菜，图上、菜名与价格在下 · <b>点图看大图</b>（可双指放大）</figcaption></figure>
         </div>
         
       </div>
     </div>
 
-    <div class="card shop opt" data-group="shop" data-value="啜品港湾" data-label="啜品港湾（人均 130–308）">
-      <div class="gallery">
-      <figure><img src="img/cp-room-1.jpg" alt="包间：大圆桌带转盘，青绿色皮椅，蓝色花纹墙面" loading="lazy" decoding="async"><figcaption>包间：大圆桌带转盘，青绿色皮椅，蓝色花纹墙面</figcaption></figure>
-      </div>
+    <div class="card shop shop--cp opt" data-group="shop" data-value="啜品港湾" data-label="啜品港湾（人均 130–308）">
       <div class="body">
         <h3>啜品港湾</h3>
         <div class="meta">精致粤菜 · 早茶 · 海鲜 · 天后路 21 号鹿谷智汇创意园</div>
@@ -395,6 +390,11 @@
           </tbody>
           </table>
           <div class="sum">整桌参考：<b>经济型 ≈ 2,604 元（人均 130）</b>；体面型 5,444–6,152 元（人均 272–308）。</div>
+          <h4 class="mt">饭店环境</h4>
+          <div class="gallery">
+      <figure><a href="img/cp-room-1.jpg" target="_blank" rel="noopener"><img src="img/cp-room-1.jpg" alt="包间：大圆桌带转盘，青绿色皮椅，蓝色花纹墙面" loading="lazy" decoding="async"></a><figcaption>包间：大圆桌带转盘，青绿色皮椅，蓝色花纹墙面</figcaption></figure>
+      </div>
+          <h4 class="mt">菜单实物</h4>
         <figure class="menuboard"><a href="img/menu-cp.jpg" target="_blank" rel="noopener"><img src="img/menu-cp.jpg" alt="招牌菜拼图：每格是一道菜，图上、菜名与价格在下" loading="lazy" decoding="async"></a><figcaption>招牌菜拼图：每格是一道菜，图上、菜名与价格在下 · <b>点图看大图</b>（可双指放大）</figcaption></figure>
         </div>
         
@@ -440,25 +440,22 @@
   <section>
     <div class="sechead"><span class="no">05</span><h2>请领导批示</h2></div>
     <div class="req">
-      <h3>一、上山路线</h3>
-      <div class="q">选一条</div>
-      <div class="optline" data-group="req-route" data-value="台阶上、西线下"><span class="bx"></span>台阶上、西线下<span class="sm">6.65 km · 推荐</span></div>
-      <div class="optline" data-group="req-route" data-value="台阶往返"><span class="bx"></span>台阶往返<span class="sm">3.97 km</span></div>
+      <div class="q" style="margin-bottom:10px">上山路线已定：台阶上、西线下（6.65 km）</div>
 
-      <h3 style="margin-top:16px">二、晚餐饭店</h3>
+      <h3>一、晚餐饭店</h3>
       <div class="q">选一家</div>
       <div class="optline" data-group="req-shop" data-value="黄山鲁农庄"><span class="bx"></span>黄山鲁农庄<span class="sm">0.9 km · 人均 87</span></div>
       <div class="optline" data-group="req-shop" data-value="榕记南沙店"><span class="bx"></span>榕记南沙店<span class="sm">1.7 km · 100–150</span></div>
       <div class="optline" data-group="req-shop" data-value="锅上蒸·进港店"><span class="bx"></span>锅上蒸·进港店<span class="sm">3.4 km · 时价</span></div>
       <div class="optline" data-group="req-shop" data-value="啜品港湾"><span class="bx"></span>啜品港湾<span class="sm">3.5 km · 130–308</span></div>
 
-      <h3 style="margin-top:16px">三、开饭时间</h3>
+      <h3 style="margin-top:16px">二、开饭时间</h3>
       <div class="q">选一档</div>
       <div class="optline" data-group="req-meal" data-value="18:30"><span class="bx"></span>18:30 开饭<span class="sm">推荐</span></div>
       <div class="optline" data-group="req-meal" data-value="19:00"><span class="bx"></span>19:00 开饭<span class="sm">先歇一脚</span></div>
       <div class="optline" data-group="req-meal" data-value="19:30"><span class="bx"></span>19:30 开饭<span class="sm">偏晚</span></div>
 
-      <textarea id="note" placeholder="四、其他意见（可留空）"></textarea>
+      <textarea id="note" placeholder="三、其他意见（可留空）"></textarea>
 
       <div class="sign">
         <span>领导签字</span><input id="leader" placeholder="请填写">
@@ -504,7 +501,8 @@
         el.classList.add('sel');
         pick[key] = { value: el.dataset.value, label: el.dataset.label || el.dataset.value };
         // 同步到请示区
-        var map = {route:'req-route', shop:'req-shop', meal:'req-meal'};
+        var map = {shop:'req-shop', meal:'req-meal'};
+        if(!map[key]){render();return;}
         document.querySelectorAll('[data-group="'+map[key]+'"]').forEach(function(o){
           o.classList.toggle('sel', o.dataset.value === pick[key].value);
         });
@@ -518,14 +516,14 @@
   bindGroup('.opt[data-group="meal"]', 'meal');
 
   // 请示区选项也能直接点
-  ['req-route','req-shop','req-meal'].forEach(function(g){
-    var key = g === 'req-route' ? 'route' : (g === 'req-shop' ? 'shop' : 'meal');
+  ['req-shop','req-meal'].forEach(function(g){
+    var key = g === 'req-shop' ? 'shop' : 'meal';
     document.querySelectorAll('[data-group="'+g+'"]').forEach(function(o){
       o.addEventListener('click', function(){
         document.querySelectorAll('[data-group="'+g+'"]').forEach(function(x){ x.classList.remove('sel'); });
         o.classList.add('sel');
         pick[key] = { value: o.dataset.value, label: o.dataset.value };
-        var map = {route:'route', shop:'shop', meal:'meal'};
+        var map = {shop:'shop', meal:'meal'};
         document.querySelectorAll('.opt[data-group="'+map[key]+'"]').forEach(function(c){
           c.classList.toggle('sel', c.dataset.value === o.dataset.value);
         });
@@ -537,10 +535,9 @@
   function render(){
     var s = document.getElementById('sum');
     var parts = [];
-    if(pick.route) parts.push('路线 ' + pick.route.value);
     if(pick.shop) parts.push(pick.shop.label);
     if(pick.meal) parts.push(pick.meal.value + ' 开饭');
-    s.innerHTML = parts.length ? '已选：<b>' + parts.join(' · ') + '</b>' : '还没勾选 —— 点上面的方案卡片即可';
+    s.innerHTML = parts.length ? '已选：<b>' + parts.join(' · ') + '</b>' : '还没勾选 —— 点上面的饭店卡片即可';
   }
 
   window.showSheet = function(){
@@ -551,11 +548,12 @@
     var t = [];
     t.push('【团建请示】黄山鲁徒步 + 晚餐选店');
     t.push('');
-    t.push('一、上山路线：' + (pick.route ? labelOf('route', pick.route.value) : '待定'));
-    t.push('二、晚餐饭店：' + (pick.shop ? labelOf('shop', pick.shop.value) : '待定'));
-    t.push('三、开饭时间：' + (pick.meal ? pick.meal.value + ' 开饭' : '待定'));
+    t.push('上山路线：台阶上、西线下（6.65 km）');
+    t.push('');
+    t.push('一、晚餐饭店：' + (pick.shop ? labelOf('shop', pick.shop.value) : '待定'));
+    t.push('二、开饭时间：' + (pick.meal ? pick.meal.value + ' 开饭' : '待定'));
     var note = (document.getElementById('note').value || '').trim();
-    if(note) t.push('四、其他意见：' + note);
+    if(note) t.push('三、其他意见：' + note);
     var who = (document.getElementById('leader').value || '').trim();
     var d = (document.getElementById('date').value || '').trim();
     if(who || d) t.push(''), t.push('领导签字：' + (who || '＿＿＿') + '　　日期：' + (d || '＿＿＿'));
