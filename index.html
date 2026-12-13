@@ -147,6 +147,11 @@
   .optline.sel .bx::after{content:""; width:9px; height:9px; border-radius:50%; background:var(--green-2)}
   .optline span.sm{color:var(--ink-3); font-size:11.5px; margin-left:auto}
   .sign{display:flex; gap:10px; margin-top:14px; font-size:12.5px; color:var(--ink-3); align-items:center}
+  .steps{margin:10px 0 0; padding:0 0 0 2px; list-style:none}
+  .steps li{font-size:12.5px; line-height:1.7; color:var(--ink-2); margin-bottom:9px; padding-left:11px; position:relative}
+  .steps li::before{content:""; position:absolute; left:0; top:8px; width:5px; height:5px; border-radius:50%; background:var(--green-2)}
+  .steps b{color:var(--ink-1); display:inline-block; margin-right:6px}
+  .meta .sep{color:var(--ink-3); margin:0 6px}
   .notes{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px}
   .notes p{margin:0 0 10px; font-size:13px; line-height:1.75; color:var(--ink-2)}
   .notes p:last-child{margin-bottom:0}
@@ -235,12 +240,18 @@
       <div class="row"><span class="k">上山</span><span class="v">台阶 1.82 km · 55 分钟</span></div>
       <div class="row"><span class="k">下山</span><span class="v ok">西线缓坡 2.68 km · 宽缓</span></div>
       <div class="row"><span class="k">车停哪</span><span class="v">东门停车场（正规车位）</span></div>
+      <ul class="steps">
+        <li><b>从哪上</b>东门（港前大道北）进山，沿九王庙大道走 2.15 km 平路热身，到「九王庙村北侧台阶口」从这里上山；台阶 1.82 km 连续上到主峰。</li>
+        <li><b>从哪下</b>山顶电视塔旁往西，走西线步道 2.68 km，下到西门（金岭南路南侧）集合等车，再摆渡 10 分钟回东门取车。</li>
+        <li><b>休息怎么排</b>台阶口停 5 分钟补水上洗手间（山上没有厕所）；登顶后观景台停 15 分钟合影；下山中途不设休息，一口气到西门。</li>
+      </ul>
     </div>
 
     <div class="tl">
       <div class="tli"><div class="t">14:00</div><div class="d">公司集合出发，自驾四人一车</div></div>
       <div class="tli"><div class="t">14:50</div><div class="d">东门进山，九王庙大道 2.15 km 平路热身</div></div>
-      <div class="tli"><div class="t">16:15</div><div class="d">登上主峰，电视塔观景台看狮子洋、虎门大桥</div></div>
+      <div class="tli"><div class="t">15:20</div><div class="d">到九王庙村北侧台阶口，停 5 分钟补水上洗手间（山上没厕所），开始上台阶</div></div>
+      <div class="tli"><div class="t">16:15</div><div class="d">登上主峰，电视塔观景台看狮子洋、虎门大桥（停 15 分钟合影）</div></div>
       <div class="tli"><div class="t">16:30</div><div class="d">合影后走西线缓坡下山 2.68 km</div></div>
       <div class="tli key"><div class="t">17:25</div><div class="d">到西门，集合清点</div></div>
       <div class="tli"><div class="t">17:35</div><div class="d">摆渡 10 分钟回东门取车</div></div>
@@ -256,7 +267,7 @@
     <div class="card shop shop--nz opt" data-group="shop" data-value="黄山鲁农庄" data-label="黄山鲁农庄（人均 87）">
       <div class="body">
         <h3>黄山鲁农庄</h3>
-        <div class="meta">顺德/横县农家菜 · 九王庙村石抖街 49 号 102 铺</div>
+        <div class="meta">九王庙村石抖街 49 号 102 铺<span class="sep">｜</span>吃顺德、横县农家菜</div>
         <div class="pgrid">
           <div class="p"><div class="k">离东门</div><div class="v">0.9 km</div></div>
           <div class="p"><div class="k">车程</div><div class="v">4 分钟</div></div>
@@ -285,7 +296,8 @@
       <figure><a href="img/nz-room-1.jpg" target="_blank" rel="noopener"><img src="img/nz-room-1.jpg" alt="包间：14–16 人圆桌，大理石转盘、皮椅、双电磁炉" loading="lazy" decoding="async"></a><figcaption>包间：14–16 人圆桌，大理石转盘、皮椅、双电磁炉</figcaption></figure>
       </div>
           <h4 class="mt">菜单实物</h4>
-        <figure class="menuboard"><a href="img/menu-nz.jpg" target="_blank" rel="noopener"><img src="img/menu-nz.jpg" alt="菜单牌实拍（店内价目，部分菜品带图；原图是横拍的，已摆正）" loading="lazy" decoding="async"></a><figcaption>菜单牌实拍（店内价目，部分菜品带图；原图是横拍的，已摆正） · <b>点图看大图</b>（可双指放大）</figcaption></figure>
+        <figure class="menuboard"><a href="img/menu-nz.jpg" target="_blank" rel="noopener"><img src="img/menu-nz.jpg" alt="菜单牌（上半）：蒸菜、开锅生上、主食、凉菜，都带图带价" loading="lazy" decoding="async"></a><figcaption>菜单牌（上半）：蒸菜、开锅生上、主食、凉菜，都带图带价 · <b>点图看大图</b>（可双指放大）</figcaption></figure>
+        <figure class="menuboard"><a href="img/menu-nz-2.jpg" target="_blank" rel="noopener"><img src="img/menu-nz-2.jpg" alt="菜单牌（下半）：时蔬、顺德/横县鱼生、深海刺身、鱼骨加工费" loading="lazy" decoding="async"></a><figcaption>菜单牌（下半）：时蔬、顺德/横县鱼生、深海刺身、鱼骨加工费 · <b>点图看大图</b>（可双指放大）</figcaption></figure>
         </div>
         
       </div>
@@ -294,7 +306,7 @@
     <div class="card shop shop--rj opt" data-group="shop" data-value="榕记南沙店" data-label="榕记南沙店（人均 100–150）">
       <div class="body">
         <h3>榕记南沙店</h3>
-        <div class="meta">粤菜 · 烧腊 · 啫煲 · 港前大道南 123 号 102 房（蒲洲广场）</div>
+        <div class="meta">港前大道南 123 号 102 房（蒲洲广场）<span class="sep">｜</span>吃粤菜、烧腊、啫煲</div>
         <div class="pgrid">
           <div class="p"><div class="k">离东门</div><div class="v">1.7 km</div></div>
           <div class="p"><div class="k">车程</div><div class="v">5 分钟</div></div>
@@ -333,7 +345,7 @@
     <div class="card shop shop--gs opt" data-group="shop" data-value="锅上蒸·进港店" data-label="锅上蒸·进港店（人均 82–230）">
       <div class="body">
         <h3>锅上蒸 · 进港店</h3>
-        <div class="meta">石锅蒸汽海鲜 + 烧烤 · 进港大道 581 号时代维港</div>
+        <div class="meta">进港大道 581 号时代维港<span class="sep">｜</span>吃石锅蒸汽海鲜 + 烧烤</div>
         <div class="pgrid">
           <div class="p"><div class="k">离东门</div><div class="v">3.4 km</div></div>
           <div class="p"><div class="k">车程</div><div class="v">6–7 分钟</div></div>
@@ -369,7 +381,7 @@
     <div class="card shop shop--cp opt" data-group="shop" data-value="啜品港湾" data-label="啜品港湾（人均 130–308）">
       <div class="body">
         <h3>啜品港湾</h3>
-        <div class="meta">精致粤菜 · 早茶 · 海鲜 · 天后路 21 号鹿谷智汇创意园</div>
+        <div class="meta">天后路 21 号鹿谷智汇创意园<span class="sep">｜</span>吃精致粤菜、早茶、海鲜</div>
         <div class="pgrid">
           <div class="p"><div class="k">离东门</div><div class="v">3.5 km</div></div>
           <div class="p"><div class="k">车程</div><div class="v">7–9 分钟</div></div>
@@ -467,12 +479,12 @@
     <div class="notes">
       <p><b>出发时间可随时调整。</b>现在按 14:00 出发排的，前后挪 30–60 分钟都不影响行程；只要保证 17:25 前后下到西门、18:30 前后开饭就行，具体几点走听领导定。</p>
       <p><b>下雨顺延。</b>遇中雨及以上、或大风天气，活动整体推迟到下一个可行日期，不冒雨上山、也不改到室内挤着吃。</p>
-      <p><b>需要请示一件事：纪念水杯。</b>是否定制一批印公司 logo 的水杯——活动结束后每位参与的同事送一个留作纪念；以后有领导、嘉宾来公司参观学习，也可以当伴手礼送出去，成本不高、印象分不低。</p>
+      <p><b>需要请示一件事：纪念水杯。</b>是否定制一批印公司 logo 的水杯——活动结束后每位参与的同事送一个留作纪念；以后有领导、嘉宾来公司参观学习，也可以当伴手礼送出去，成本不高，能提升嘉宾对公司的印象和好感度。</p>
+      <p><b>菜单说明。</b>上面各店的菜品和价格是从店内菜单、平台公开页整理的<b>精简版</b>，和门店实际菜单可能有出入（时价菜、季节菜、套餐都会变）；确定是哪家之后，按那家当天的具体菜单来点，以到店报价为准。</p>
     </div>
   </section>
 
   <footer>
-    数据来源：四家菜单原件（PDF）逐页核对、门店电话确认包间、OpenStreetMap 步行路网实测距离、2026-12-13 平台公开页面。标「待确认」的项目未取得一手数据，不做推测。菜品价为菜单明码价，实际以到店为准。<br>
     页面由明德公司行政整理，仅供内部审批使用 · 生成于 2026-12-14
   </footer>
 </div>
