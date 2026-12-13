@@ -104,6 +104,22 @@
   .flag.warn{background:var(--amber-soft); color:var(--amber)}
   .flag.bad{background:var(--red-soft); color:var(--red)}
   .src{font-size:10.5px; color:#A9B3AC; margin-top:8px; line-height:1.5}
+  /* 菜单 + 菜品图 */
+  .menu{margin-top:12px; border-top:1px dashed var(--line); padding-top:10px}
+  .menu h4{margin:0 0 7px; font-size:12.5px; color:var(--ink-2); letter-spacing:.02em}
+  .menu table{font-size:12px}
+  .menu th, .menu td{padding:6px 8px}
+  .menu .sum{margin-top:8px; font-size:12px; color:var(--ink-2); line-height:1.6}
+  .menu .sum b{color:var(--ink-1)}
+  .dishes{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:12px; align-items:start}
+  .dishes figure{margin:0; background:#F3F0E8; border-radius:10px; overflow:hidden}
+  .dishes img{display:block; width:100%; height:auto}
+  .dishes figcaption{font-size:10.5px; color:var(--ink-3); padding:5px 7px; line-height:1.45}
+  .menuboard{margin:12px 0 0; background:#F3F0E8; border-radius:10px; overflow:hidden}
+  .menuboard img{display:block; width:100%; height:auto}
+  .menuboard figcaption{font-size:10.5px; color:var(--ink-3); padding:6px 8px; line-height:1.45}
+  .nophoto{margin-top:10px; font-size:11.5px; color:var(--amber); background:var(--amber-soft);
+    padding:7px 10px; border-radius:8px; line-height:1.5}
 
   /* 表格 */
   table{width:100%; border-collapse:collapse; font-size:12.5px; background:#fff; border-radius:12px; overflow:hidden}
@@ -241,9 +257,9 @@
 
     <div class="card shop opt" data-group="shop" data-value="黄山鲁农庄" data-label="黄山鲁农庄（人均 87）">
       <div class="gallery">
-      <figure><img src="img/nz-1.jpg" alt="包间实拍" loading="lazy" decoding="async"><figcaption>包间实拍</figcaption></figure>
-      <figure><img src="img/nz-2.jpg" alt="包间实拍（另一间）" loading="lazy" decoding="async"><figcaption>包间实拍（另一间）</figcaption></figure>
-      <figure><img src="img/nz-3.jpg" alt="包间实拍（后墙有门洞，可与隔壁打通）" loading="lazy" decoding="async"><figcaption>包间实拍（后墙有门洞，可与隔壁打通）</figcaption></figure>
+      <figure><img src="img/nz-1.jpg" alt="包间：14–16 人圆桌，大理石转盘、皮椅、双电磁炉" loading="lazy" decoding="async"><figcaption>包间：14–16 人圆桌，大理石转盘、皮椅、双电磁炉</figcaption></figure>
+      <figure><img src="img/nz-2.jpg" alt="包间：后墙有门洞，可与隔壁打通 —— 20 人一间就是这么来的" loading="lazy" decoding="async"><figcaption>包间：后墙有门洞，可与隔壁打通 —— 20 人一间就是这么来的</figcaption></figure>
+      <figure><img src="img/nz-3.jpg" alt="包间：红木双开门、金台裙、黑玻璃转盘，约 10–12 人" loading="lazy" decoding="async"><figcaption>包间：红木双开门、金台裙、黑玻璃转盘，约 10–12 人</figcaption></figure>
       </div>
       <div class="body">
         <h3>黄山鲁农庄</h3>
@@ -257,15 +273,28 @@
         <div class="row"><span class="k">招牌</span><span class="v">牛蹄焖鹅 188、黄山鲁烧鸡 68</span></div>
         <div class="row"><span class="k">停车</span><span class="v warn">院内可停，车位待确认</span></div>
         <div class="flag ok">离山脚最近 · 明码标价 · 预算最省</div>
+        <div class="menu">
+          <h4>菜单价目（店内价目 / 平台报价）</h4>
+          <table>
+          <thead><tr><th>菜品</th><th class="num">价格</th></tr></thead>
+          <tbody>
+          <tr><td>招牌牛蹄焖鹅（小 / 大）</td><td class="num">188 / 368 元</td></tr>
+          <tr><td>黄山鲁烧鸡</td><td class="num">68 元/只</td></tr>
+          <tr><td>走地鸡</td><td class="num">128 元/只</td></tr>
+          <tr><td>一鱼多食 · 大头鱼</td><td class="num">76 元/斤</td></tr>
+          <tr><td>时蔬（羽衣甘蓝、上汤桑叶芽等）</td><td class="num">30–32 元/例</td></tr>
+          <tr><td>芝麻饼 / 米饭 / 餐具</td><td class="num">28 元 / 3 元 / 2 元</td></tr>
+          </tbody>
+          </table>
+          <div class="sum">整桌参考：<b>经济型 ≈ 1,750 元（人均 87）</b>；体面型 ≈ 2,040 元（人均 102）。全部明码标价。</div>
+        <figure class="menuboard"><img src="img/menu-nz.jpg" alt="菜单牌实拍（店内价目，部分菜品带图；原图是横拍的，已摆正）" loading="lazy" decoding="async"><figcaption>菜单牌实拍（店内价目，部分菜品带图；原图是横拍的，已摆正）</figcaption></figure>
+        </div>
+        
       </div>
     </div>
 
     <div class="card shop opt" data-group="shop" data-value="榕记南沙店" data-label="榕记南沙店（人均 100–150）">
-      <div class="gallery">
-      <figure><img src="img/rj-1.jpg" alt="招牌 冰镇龟蛇" loading="lazy" decoding="async"><figcaption>招牌 冰镇龟蛇</figcaption></figure>
-      <figure><img src="img/rj-2.jpg" alt="热菜（同品牌天后宫店实拍）" loading="lazy" decoding="async"><figcaption>热菜（同品牌天后宫店实拍）</figcaption></figure>
-      <figure><img src="img/rj-3.jpg" alt="瓦煲老火汤（同品牌天后宫店实拍）" loading="lazy" decoding="async"><figcaption>瓦煲老火汤（同品牌天后宫店实拍）</figcaption></figure>
-      </div>
+      <div class="nophoto">包间实拍暂缺：网上能搜到的环境图都属于南沙天后宫店，没拿别家店的照片充数。包间可致电 181 2271 9539 约看。</div>
       <div class="body">
         <h3>榕记南沙店</h3>
         <div class="meta">粤菜 · 烧腊 · 啫煲 · 港前大道南 123 号 102 房（蒲洲广场）</div>
@@ -278,16 +307,34 @@
         <div class="row"><span class="k">招牌</span><span class="v">本地碌鹅 88、黄阁烧肉 88</span></div>
         <div class="row"><span class="k">注意</span><span class="v warn">房间茶位 10 元/位</span></div>
         <div class="flag warn">有独立房间，但特色菜（甲鱼 298）容易拉高人均</div>
-        <div class="src">图片为同品牌「南沙天后宫店」菜品实拍，本店包间以到店实看为准。</div>
+        <div class="src">菜品图为同品牌「南沙天后宫店」实拍，本店包间以到店实看为准。</div>
+        <div class="menu">
+          <h4>菜单价目（店内价目 / 平台报价）</h4>
+          <table>
+          <thead><tr><th>菜品</th><th class="num">价格</th></tr></thead>
+          <tbody>
+          <tr><td>本地特色碌鹅 / 金牌烧鹅</td><td class="num">88 元/例</td></tr>
+          <tr><td>驰名黄阁烧肉</td><td class="num">88 元/例</td></tr>
+          <tr><td>白切灵山鸡</td><td class="num">89 元/半只 · 163 元/只</td></tr>
+          <tr><td>姜油浸甲鱼</td><td class="num">298 元/例</td></tr>
+          <tr><td>避风塘大虾</td><td class="num">88 元/例</td></tr>
+          <tr><td>榕记特色炒饭</td><td class="num">45 元/例</td></tr>
+          </tbody>
+          </table>
+          <div class="sum">整桌参考：<b>经济型 ≈ 1,994 元（人均 100）</b>；体面型 ≈ 3,009 元（人均 150）。房间茶位 10 元/位另计。</div>
+        </div>
+        <div class="dishes">
+        <figure><img src="img/rj-1.jpg" alt="冰镇龟蛇（招牌）" loading="lazy" decoding="async"><figcaption>冰镇龟蛇（招牌）</figcaption></figure>
+        <figure><img src="img/rj-2.jpg" alt="姜丝焖肉类热菜" loading="lazy" decoding="async"><figcaption>姜丝焖肉类热菜</figcaption></figure>
+        <figure><img src="img/rj-3.jpg" alt="瓦煲老火汤" loading="lazy" decoding="async"><figcaption>瓦煲老火汤</figcaption></figure>
+        <figure><img src="img/rj-4.jpg" alt="茄子炒豆角" loading="lazy" decoding="async"><figcaption>茄子炒豆角</figcaption></figure>
+        <figure><img src="img/rj-5.jpg" alt="炒河粉" loading="lazy" decoding="async"><figcaption>炒河粉</figcaption></figure>
+        </div>
       </div>
     </div>
 
     <div class="card shop opt" data-group="shop" data-value="锅上蒸·进港店" data-label="锅上蒸·进港店（人均 82–230）">
-      <div class="gallery">
-      <figure><img src="img/gs-1.jpg" alt="进港店大厅" loading="lazy" decoding="async"><figcaption>进港店大厅</figcaption></figure>
-      <figure><img src="img/gs-2.jpg" alt="石锅蒸汽海鲜：锅底煮粥、上层蒸" loading="lazy" decoding="async"><figcaption>石锅蒸汽海鲜：锅底煮粥、上层蒸</figcaption></figure>
-      <figure><img src="img/gs-3.jpg" alt="生蚝（时价）" loading="lazy" decoding="async"><figcaption>生蚝（时价）</figcaption></figure>
-      </div>
+      <div class="nophoto">包间实拍暂缺：网上只找到大厅和门面图，包间需现场看或让店家发图。</div>
       <div class="body">
         <h3>锅上蒸 · 进港店</h3>
         <div class="meta">石锅蒸汽海鲜 + 烧烤 · 进港大道 581 号时代维港</div>
@@ -300,15 +347,30 @@
         <div class="row"><span class="k">玩法</span><span class="v">锅底煮粥、上层蒸海鲜，另可烧烤</span></div>
         <div class="row"><span class="k">风险</span><span class="v bad">海鲜全部时价，预算封不住</span></div>
         <div class="flag bad">想控制金额，要先让店家锁总价套餐</div>
+        <div class="menu">
+          <h4>菜单价目（店内价目 / 平台报价）</h4>
+          <table>
+          <thead><tr><th>菜品</th><th class="num">价格</th></tr></thead>
+          <tbody>
+          <tr><td>固定价套餐（只吃固定价）</td><td class="num">82–105 元/人</td></tr>
+          <tr><td>固定价 + 加海鲜</td><td class="num">138–158 元/人</td></tr>
+          <tr><td>宴请档</td><td class="num">285–315 元/人</td></tr>
+          <tr><td>生蚝、花蟹、龙虾等</td><td class="num">时价</td></tr>
+          <tr><td>茶位 / 调料</td><td class="num">8 元/位 + 8 元/位</td></tr>
+          </tbody>
+          </table>
+          <div class="sum">整桌参考：<b>经济型 ≈ 1,632 元（人均 82）</b>；加海鲜 ≈ 2,742 元起。海鲜时价，必须让店家先报总价。</div>
+        </div>
+        <div class="dishes">
+        <figure><img src="img/gs-1.jpg" alt="一桌蒸汽海鲜（虾、白贝、带子）" loading="lazy" decoding="async"><figcaption>一桌蒸汽海鲜（虾、白贝、带子）</figcaption></figure>
+        <figure><img src="img/gs-2.jpg" alt="石锅：上层蒸海鲜、锅底煮粥" loading="lazy" decoding="async"><figcaption>石锅：上层蒸海鲜、锅底煮粥</figcaption></figure>
+        <figure><img src="img/gs-3.jpg" alt="生蚝（时价）" loading="lazy" decoding="async"><figcaption>生蚝（时价）</figcaption></figure>
+        </div>
       </div>
     </div>
 
     <div class="card shop opt" data-group="shop" data-value="啜品港湾" data-label="啜品港湾（人均 130–308）">
-      <div class="gallery">
-      <figure><img src="img/cp-1.jpg" alt="卡座与木格栅隔断" loading="lazy" decoding="async"><figcaption>卡座与木格栅隔断</figcaption></figure>
-      <figure><img src="img/cp-2.jpg" alt="茶点出品" loading="lazy" decoding="async"><figcaption>茶点出品</figcaption></figure>
-      <figure><img src="img/cp-3.jpg" alt="店内环境" loading="lazy" decoding="async"><figcaption>店内环境</figcaption></figure>
-      </div>
+      <div class="nophoto">包间实拍暂缺：网上只有卡座和大厅图，包间需现场看或让店家发图。</div>
       <div class="body">
         <h3>啜品港湾</h3>
         <div class="meta">精致粤菜 · 早茶 · 海鲜 · 天后路 21 号鹿谷智汇创意园</div>
@@ -321,6 +383,26 @@
         <div class="row"><span class="k">招牌</span><span class="v">豆酱焗膏蟹 288/斤、清蒸东星斑 268/斤</span></div>
         <div class="row"><span class="k">适合</span><span class="v">要请客、场面好看的时候</span></div>
         <div class="flag warn">单价高，按体面档 20 人约 5,400–6,200 元</div>
+        <div class="menu">
+          <h4>菜单价目（店内价目 / 平台报价）</h4>
+          <table>
+          <thead><tr><th>菜品</th><th class="num">价格</th></tr></thead>
+          <tbody>
+          <tr><td>罗勒潮州豆酱焗膏蟹</td><td class="num">288 元/斤</td></tr>
+          <tr><td>清蒸东星斑</td><td class="num">268 元/斤</td></tr>
+          <tr><td>5 头鲍鱼</td><td class="num">30 元/只</td></tr>
+          <tr><td>玫瑰盐烤羊排</td><td class="num">298 元/例</td></tr>
+          <tr><td>有机番茄焗花胶</td><td class="num">178 元/例</td></tr>
+          <tr><td>芦笋百合炒鲍鱼片</td><td class="num">138 元/例</td></tr>
+          </tbody>
+          </table>
+          <div class="sum">整桌参考：<b>经济型 ≈ 2,604 元（人均 130）</b>；体面型 5,444–6,152 元（人均 272–308）。</div>
+        </div>
+        <div class="dishes">
+        <figure><img src="img/cp-1.jpg" alt="一桌茶点（本店早茶是主力）" loading="lazy" decoding="async"><figcaption>一桌茶点（本店早茶是主力）</figcaption></figure>
+        <figure><img src="img/cp-2.jpg" alt="点心拼盘" loading="lazy" decoding="async"><figcaption>点心拼盘</figcaption></figure>
+        <figure><img src="img/cp-3.jpg" alt="茶点另拍" loading="lazy" decoding="async"><figcaption>茶点另拍</figcaption></figure>
+        </div>
       </div>
     </div>
   </section>
