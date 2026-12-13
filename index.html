@@ -41,7 +41,7 @@
 
   /* 数字 */
   .facts{display:grid; grid-template-columns:repeat(2,1fr); gap:10px; margin-bottom:26px}
-  .fact{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:11px 13px}
+  .fact{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:11px 13px; text-align:center}
   .fact .k{font-size:11.5px; color:var(--ink-3)}
   .fact .v{font-size:18px; font-weight:700; margin-top:2px}
   .fact .v small{font-size:11.5px; font-weight:500; color:var(--ink-3); margin-left:2px}
@@ -147,6 +147,10 @@
   .optline.sel .bx::after{content:""; width:9px; height:9px; border-radius:50%; background:var(--green-2)}
   .optline span.sm{color:var(--ink-3); font-size:11.5px; margin-left:auto}
   .sign{display:flex; gap:10px; margin-top:14px; font-size:12.5px; color:var(--ink-3); align-items:center}
+  .notes{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px}
+  .notes p{margin:0 0 10px; font-size:13px; line-height:1.75; color:var(--ink-2)}
+  .notes p:last-child{margin-bottom:0}
+  .notes b{color:var(--ink-1)}
   .sign input{flex:1; min-width:0; border:none; border-bottom:1px solid var(--line); background:transparent;
     padding:5px 2px; font:inherit; color:var(--ink); outline:none}
   .sign input:focus{border-bottom-color:var(--green-2)}
@@ -338,7 +342,6 @@
         <div class="row"><span class="k">包间</span><span class="v ok">1 间可坐 20 人</span></div>
         <div class="row"><span class="k">玩法</span><span class="v">锅底煮粥、上层蒸海鲜，另可烧烤</span></div>
         <div class="row"><span class="k">风险</span><span class="v bad">海鲜全部时价，预算封不住</span></div>
-        <div class="flag bad">想控制金额，要先让店家锁总价套餐</div>
         <div class="menu">
           <h4>菜单价目（店内价目 / 平台报价）</h4>
           <table>
@@ -456,32 +459,36 @@
       <div class="optline" data-group="req-meal" data-value="19:30"><span class="bx"></span>19:30 开饭<span class="sm">偏晚</span></div>
 
       <textarea id="note" placeholder="三、其他意见（可留空）"></textarea>
+    </div>
+  </section>
 
-      <div class="sign">
-        <span>领导签字</span><input id="leader" placeholder="请填写">
-        <span>日期</span><input id="date" placeholder="月 / 日">
-      </div>
+  <section>
+    <div class="sechead"><span class="no">06</span><h2>备注</h2></div>
+    <div class="notes">
+      <p><b>出发时间可随时调整。</b>现在按 14:00 出发排的，前后挪 30–60 分钟都不影响行程；只要保证 17:25 前后下到西门、18:30 前后开饭就行，具体几点走听领导定。</p>
+      <p><b>下雨顺延。</b>遇中雨及以上、或大风天气，活动整体推迟到下一个可行日期，不冒雨上山、也不改到室内挤着吃。</p>
+      <p><b>需要请示一件事：纪念水杯。</b>是否定制一批印公司 logo 的水杯——活动结束后每位参与的同事送一个留作纪念；以后有领导、嘉宾来公司参观学习，也可以当伴手礼送出去，成本不高、印象分不低。</p>
     </div>
   </section>
 
   <footer>
     数据来源：四家菜单原件（PDF）逐页核对、门店电话确认包间、OpenStreetMap 步行路网实测距离、2026-12-13 平台公开页面。标「待确认」的项目未取得一手数据，不做推测。菜品价为菜单明码价，实际以到店为准。<br>
-    页面由明德公司行政整理，仅供内部审批使用 · 生成于 2026-12-13
+    页面由明德公司行政整理，仅供内部审批使用 · 生成于 2026-12-14
   </footer>
 </div>
 
 <div class="bar">
   <div class="in">
     <div class="sum" id="sum">还没勾选 —— 点上面的方案卡片即可</div>
-    <button onclick="showSheet()">生成请示</button>
+    <button onclick="showSheet()">生成结果</button>
   </div>
 </div>
 
 <div class="sheet" id="sheet">
   <div class="mask" onclick="hideSheet()"></div>
   <div class="panel">
-    <h3>请示文本</h3>
-    <div class="tip">可直接复制发给领导，或截图存档</div>
+    <h3>最终结果</h3>
+    <div class="tip">可直接复制发给负责人做后续安排</div>
     <pre id="txt"></pre>
     <div class="acts">
       <button class="copy" onclick="copyTxt()">复制文本</button>
@@ -546,7 +553,7 @@
       return (c && c.dataset.label) ? c.dataset.label : value;
     }
     var t = [];
-    t.push('【团建请示】黄山鲁徒步 + 晚餐选店');
+    t.push('【团建安排 · 最终结果】黄山鲁徒步 + 晚餐选店');
     t.push('');
     t.push('上山路线：台阶上、西线下（6.65 km）');
     t.push('');
@@ -554,9 +561,8 @@
     t.push('二、开饭时间：' + (pick.meal ? pick.meal.value + ' 开饭' : '待定'));
     var note = (document.getElementById('note').value || '').trim();
     if(note) t.push('三、其他意见：' + note);
-    var who = (document.getElementById('leader').value || '').trim();
-    var d = (document.getElementById('date').value || '').trim();
-    if(who || d) t.push(''), t.push('领导签字：' + (who || '＿＿＿') + '　　日期：' + (d || '＿＿＿'));
+    t.push('');
+    t.push('备注：出发时间可随时调整；遇中雨及以上或大风天气顺延。另请领导定夺：是否定制印公司 logo 的水杯（活动后送参与者，日后可作来访伴手礼）。');
     document.getElementById('txt').textContent = t.join('\n');
     document.getElementById('sheet').classList.add('on');
   };
