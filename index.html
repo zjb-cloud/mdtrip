@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#14532D">
+<link rel="icon" href="data:,">
 <title>黄山鲁徒步两套方案 + 晚餐 · 团建决策页</title>
 <style>
   :root{
@@ -543,7 +544,7 @@
 
       <h3 style="margin-top:16px">二、开饭时间</h3>
       <div class="q">选一档</div>
-      <div class="optline" data-group="req-meal" data-value="18:30"><span class="bx"></span>18:30 开饭<span class="sm">只适合 方案二</span></div>
+      <div class="optline" data-group="req-meal" data-value="18:30"><span class="bx"></span>18:30 开饭<span class="sm">只适合方案二</span></div>
       <div class="optline" data-group="req-meal" data-value="19:00"><span class="bx"></span>19:00 开饭<span class="sm">推荐</span></div>
       <div class="optline" data-group="req-meal" data-value="19:30"><span class="bx"></span>19:30 开饭<span class="sm">偏晚</span></div>
 
@@ -633,11 +634,9 @@
     });
   });
 
-  function planText(v){
-    if(v === 'A') return '方案一：10.9 km 长线纯爬山';
-    if(v === 'B') return '方案二：8.1 km 环线 + 搭建 & 剥柚子';
-    return v;
-  }
+  function planName(v){ return v === 'A' ? '方案一' : v === 'B' ? '方案二' : ''; }
+  function planNote(v){ return v === 'A' ? '10.9 km 长线纯爬山' : v === 'B' ? '8.1 km 环线 + 搭建 & 剥柚子' : ''; }
+  function planText(v){ return planName(v) + '：' + planNote(v); }
 
   function render(){
     var parts = [];
@@ -654,7 +653,7 @@
     t.push('【团建安排 · 最终结果】黄山鲁徒步 + 晚餐（2026 年 12 月 18 日 周五）');
     t.push('');
     t.push('出发：13:00 公司楼下集合，打车 4 人一台，全天费用公司承担');
-    t.push('方案：' + (pick.plan ? planText(pick.plan.value) : '待定'));
+    t.push('方案：' + (pick.plan ? planName(pick.plan.value) + '（' + planNote(pick.plan.value) + '）' : '待定'));
     t.push('晚餐：' + (pick.plan ? SHOP[pick.plan.value] : '待定'));
     t.push('开饭：' + (pick.meal ? pick.meal.value : '待定'));
     t.push('纪念水杯：' + (pick.cup ? pick.cup.value : '待定'));
