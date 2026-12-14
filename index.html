@@ -636,7 +636,7 @@
 
   function planName(v){ return v === 'A' ? '方案一' : v === 'B' ? '方案二' : ''; }
   function planNote(v){ return v === 'A' ? '10.9 km 长线纯爬山' : v === 'B' ? '8.1 km 环线 + 搭建 & 剥柚子' : ''; }
-  function planText(v){ return planName(v) + '：' + planNote(v); }
+  function planText(v){ return planName(v) + ' · ' + planNote(v); }
 
   function render(){
     var parts = [];
