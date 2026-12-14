@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#14532D">
 <link rel="icon" href="data:,">
-<title>黄山鲁徒步两套方案 + 晚餐 · 团建决策页</title>
+<title>黄山鲁 8.1 km 环线 + 晚餐 · 团建安排</title>
 <style>
   :root{
     --ink:#16211B; --ink-2:#4A554E; --ink-3:#7C8880;
@@ -31,11 +31,11 @@
   h1{margin:0; font-size:25px; line-height:1.3; letter-spacing:-.01em}
   .sub{margin-top:6px; font-size:13px; color:var(--ink-3)}
   .badge{display:inline-block; margin-top:10px; padding:4px 11px; border-radius:999px;
-    background:var(--amber-soft); color:var(--amber); font-size:12px; font-weight:600}
+    background:var(--green-soft); color:var(--green-2); font-size:12px; font-weight:600}
 
   .verdict{background:var(--green); color:#fff; border-radius:var(--radius); padding:18px 18px 16px; margin:6px 0 18px}
   .verdict .k{font-size:11.5px; letter-spacing:.14em; opacity:.7; margin-bottom:8px}
-  .verdict h2{margin:0; font-size:19px; line-height:1.5; font-weight:700}
+  .verdict h2{margin:0; font-size:19px; line-height:1.55; font-weight:700}
   .verdict p{margin:10px 0 0; font-size:13.5px; line-height:1.7; opacity:.9}
 
   .facts{display:grid; grid-template-columns:repeat(2,1fr); gap:10px; margin-bottom:26px}
@@ -50,13 +50,7 @@
   .sechead h2{margin:0; font-size:17.5px}
   .sechead .hint{margin-left:auto; font-size:11.5px; color:var(--ink-3)}
 
-  .card{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px; margin-bottom:10px;
-    transition:border-color .15s, box-shadow .15s}
-  .opt{cursor:pointer; position:relative}
-  .opt:active{transform:scale(.997)}
-  .opt.sel{border-color:var(--green-2); box-shadow:0 0 0 2px rgba(28,107,60,.14)}
-  .opt.sel::after{content:"已选"; position:absolute; top:12px; right:12px; font-size:10.5px; font-weight:700;
-    color:#fff; background:var(--green-2); border-radius:999px; padding:2px 8px}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px; margin-bottom:10px}
   .row{display:flex; justify-content:space-between; gap:12px; padding:7px 0; border-top:1px dashed var(--line-2); font-size:13.5px}
   .row:first-of-type{border-top:none}
   .row .k{color:var(--ink-2); white-space:nowrap}
@@ -66,8 +60,6 @@
   .rtitle{display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:4px}
   .rtitle h3{margin:0; font-size:15.5px}
   .tag{font-size:10.5px; font-weight:700; padding:2px 8px; border-radius:999px; background:var(--green-soft); color:var(--green-2)}
-  .tag.gray{background:#F0EEE8; color:var(--ink-3)}
-  .tag.amber{background:var(--amber-soft); color:var(--amber)}
   .rdesc{font-size:12.5px; color:var(--ink-3); margin:0 0 10px}
 
   .tl{margin:8px 0 2px 12px; padding-left:20px; border-left:2px solid rgba(20,40,25,.14)}
@@ -79,17 +71,10 @@
   .tli .t{font-size:12.5px; font-weight:700; color:var(--green-2); font-variant-numeric:tabular-nums}
   .tli .d{font-size:13px; color:var(--ink-2); line-height:1.55}
 
-  .shop{padding:0; overflow:hidden; border-width:1px; border-left-width:6px}
+  .shop{padding:0; overflow:hidden; border-width:1px; border-left-width:6px;
+    background:#F2F8F3; border-color:#CFE4D5; border-left-color:#2F6B4F}
   .shop .body{padding:13px 14px 14px}
-  .shop--yx{background:#FDF4F0; border-color:#EEDCCF; border-left-color:#B4462A}
-  .shop--nz{background:#F2F8F3; border-color:#CFE4D5; border-left-color:#2F6B4F}
-  .shop--yx h3{color:#A6401F}
-  .shop--nz h3{color:#2F6B4F}
-  .gallery{background:transparent; border-radius:10px; overflow:hidden; border:1px solid rgba(0,0,0,.06)}
-  .gallery figure{margin:0; position:relative}
-  .gallery img{display:block; width:100%; height:auto; background:#EDE9E1}
-  .gallery figcaption{font-size:11.5px; color:var(--ink-3); padding:7px 12px; background:rgba(255,255,255,.75)}
-  .shop h3{margin:0 0 2px; font-size:17px}
+  .shop h3{margin:0 0 2px; font-size:17px; color:#2F6B4F}
   .shop .meta{font-size:12px; color:var(--ink-3); margin-bottom:8px}
   .pgrid{display:grid; grid-template-columns:repeat(2,1fr); gap:8px; margin:10px 0 6px}
   .pgrid .p{background:rgba(255,255,255,.75); border-radius:9px; padding:8px 6px; text-align:center}
@@ -98,26 +83,23 @@
   .flag{display:inline-block; font-size:11px; padding:2px 8px; border-radius:6px; margin-top:6px}
   .flag.ok{background:var(--green-soft); color:var(--green-2)}
   .flag.warn{background:var(--amber-soft); color:var(--amber)}
-  .flag.bad{background:var(--red-soft); color:var(--red)}
   .src{font-size:10.5px; color:#A9B3AC; margin-top:8px; line-height:1.5}
+
+  .gallery{background:transparent; border-radius:10px; overflow:hidden; border:1px solid rgba(0,0,0,.06)}
+  .gallery figure{margin:0}
+  .gallery img{display:block; width:100%; height:auto; background:#EDE9E1}
+  .gallery figcaption{font-size:11.5px; color:var(--ink-3); padding:7px 12px; background:rgba(255,255,255,.75)}
 
   .menu{margin-top:12px; border-top:1px dashed rgba(0,0,0,.10); padding-top:10px}
   .menu h4{margin:0 0 7px; font-size:12.5px; color:var(--ink-2); letter-spacing:.02em}
   .menu h4.mt{margin-top:16px}
-  .menu table{font-size:12px; background:rgba(255,255,255,.7); border-radius:8px}
-  .menu th, .menu td{padding:6px 8px}
-  .menu .sum{margin-top:8px; font-size:12px; color:var(--ink-2); line-height:1.6}
-  .menu .sum b{color:var(--ink-1)}
-  .dishes{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:12px; align-items:start}
-  .dishes figure{margin:0; background:#F3F0E8; border-radius:10px; overflow:hidden}
-  .dishes img{display:block; width:100%; height:auto}
-  .dishes figcaption{font-size:10.5px; color:var(--ink-3); padding:5px 7px; line-height:1.45}
-  .menuboard{margin:12px 0 0; background:#F3F0E8; border-radius:10px; overflow:hidden}
-.routemap{margin:14px 0 4px; background:#fff; border:1px solid var(--line); border-radius:12px; overflow:hidden}
-.routemap img{display:block; width:100%; height:auto}
-.routemap figcaption{font-size:11px; color:var(--ink-3); padding:7px 12px; border-top:1px solid var(--line); background:#FCFBF7; line-height:1.45}
+  .menuboard{margin:0; background:#F3F0E8; border-radius:10px; overflow:hidden}
   .menuboard img{display:block; width:100%; height:auto}
   .menuboard figcaption{font-size:10.5px; color:var(--ink-3); padding:6px 8px; line-height:1.45}
+
+  .routemap{margin:14px 0 4px; background:#fff; border:1px solid var(--line); border-radius:12px; overflow:hidden}
+  .routemap img{display:block; width:100%; height:auto}
+  .routemap figcaption{font-size:11px; color:var(--ink-3); padding:7px 12px; border-top:1px solid var(--line); background:#FCFBF7; line-height:1.45}
 
   figure.shot{position:relative}
   figure.shot > a{display:block; min-height:150px; background:#EDE9E1;
@@ -130,39 +112,21 @@
   figure.shot.ok::after,figure.shot.err::after{display:none}
   figure.shot img{opacity:0; transition:opacity .3s ease}
   figure.shot.ok img{opacity:1}
-  .nophoto{margin-top:10px; font-size:11.5px; color:var(--amber); background:var(--amber-soft);
-    padding:7px 10px; border-radius:8px; line-height:1.5}
 
   table{width:100%; border-collapse:collapse; font-size:12.5px; background:#fff; border-radius:12px; overflow:hidden}
   th,td{padding:9px 8px; text-align:center; border-bottom:1px solid var(--line-2)}
   th{background:#F2EFE7; font-weight:700; font-size:11.5px; color:var(--ink-2); white-space:nowrap}
-  td.num{text-align:center; font-variant-numeric:tabular-nums; white-space:nowrap}
+  td.num{font-variant-numeric:tabular-nums; white-space:nowrap}
   tr:last-child td{border-bottom:none}
-  .menu table tr.cat td{background:#F7F3EA; font-weight:700; font-size:11.5px; color:var(--amber); text-align:left}
 
   .req{background:#fff; border:1.5px solid var(--green); border-radius:var(--radius); padding:16px}
-  .req h3{margin:0 0 4px; font-size:14px}
-  .req .q{font-size:12px; color:var(--ink-3); margin-bottom:10px}
-  .optline{display:flex; align-items:center; gap:10px; padding:9px 4px; border-top:1px dashed var(--line-2); font-size:13.5px; cursor:pointer}
-  .optline:first-of-type{border-top:none}
-  .optline .bx{width:17px; height:17px; border-radius:50%; border:1.8px solid #BFB9AA; flex:none; display:grid; place-items:center}
-  .optline.sel .bx{border-color:var(--green-2)}
-  .optline.sel .bx::after{content:""; width:9px; height:9px; border-radius:50%; background:var(--green-2)}
-  .optline span.sm{color:var(--ink-3); font-size:11.5px; margin-left:auto; text-align:right}
-  .sign{display:flex; gap:10px; margin-top:14px; font-size:12.5px; color:var(--ink-3); align-items:center}
-  .steps{margin:10px 0 0; padding:0 0 0 2px; list-style:none}
-  .steps li{font-size:12.5px; line-height:1.7; color:var(--ink-2); margin-bottom:9px; padding-left:11px; position:relative}
-  .steps li::before{content:""; position:absolute; left:0; top:8px; width:5px; height:5px; border-radius:50%; background:var(--green-2)}
-  .steps b{color:var(--ink-1); display:inline-block; margin-right:6px}
+  .req .q{font-size:12.5px; color:var(--ink-3); margin-bottom:10px; line-height:1.7}
   .notes{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px}
   .notes p{margin:0 0 10px; font-size:13px; line-height:1.75; color:var(--ink-2)}
   .notes p:last-child{margin-bottom:0}
   .notes b{color:var(--ink-1)}
-  .sign input{flex:1; min-width:0; border:none; border-bottom:1px solid var(--line); background:transparent;
-    padding:5px 2px; font:inherit; color:var(--ink); outline:none}
-  .sign input:focus{border-bottom-color:var(--green-2)}
   textarea{width:100%; min-height:52px; border:1px solid var(--line); border-radius:9px; padding:8px 10px;
-    font:inherit; font-size:13px; background:#FCFBF8; outline:none; resize:vertical; margin-top:8px}
+    font:inherit; font-size:13px; background:#FCFBF8; outline:none; resize:vertical}
   textarea:focus{border-color:var(--green-2)}
 
   .alert{background:var(--amber-soft); border:1px solid #EBD3AC; border-left:5px solid var(--amber);
@@ -175,7 +139,6 @@
   .bar .in{max-width:760px; margin:0 auto; display:flex; align-items:center; gap:12px}
   .bar .sum{flex:1; min-width:0; font-size:12.5px; color:var(--ink-2); line-height:1.45;
     display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
-  .bar .sum b{color:var(--ink)}
   .bar button{border:none; border-radius:11px; background:var(--green); color:#fff; font:inherit; font-size:13.5px;
     font-weight:700; padding:11px 16px; white-space:nowrap}
   .bar button:active{background:var(--green-2)}
@@ -216,7 +179,6 @@
     .bar,.sheet{display:none !important}
     #boot{display:none !important}
     body{background:#fff}
-    .opt.sel::after{display:none}
     section{break-inside:avoid}
   }
 </style>
@@ -229,168 +191,92 @@
 </div>
 <div class="wrap">
 
-  <div class="brandbar"><span class="dot"></span>明德公司 · 团建决策材料</div>
+  <div class="brandbar"><span class="dot"></span>明德公司 · 团建安排</div>
 
   <header>
-    <h1>黄山鲁徒步 · 两套方案</h1>
+    <h1>黄山鲁 8.1 km 环线</h1>
     <div class="sub">2026 年 12 月 18 日（周五）· 20 人 · 下午爬山、晚上吃饭</div>
-    <div class="badge">两案选一，请领导圈定</div>
+    <div class="badge">13:30 出发 · 不安排活动</div>
   </header>
 
   <div class="verdict">
-    <div class="k">一 句 话 方 案</div>
-    <h2>13:00 公司楼下集合，打车出发（4 人一台）：<br>方案一 走 10.9 km 长线纯爬山<br>方案二 走 8.1 km 环线登顶后加两个小活动</h2>
-    <p>方案一下山回起点，就地走去遇见湘吃湘菜；方案二下山到黄山鲁农庄，先玩搭建和剥柚子再开饭。全天活动产生的费用由公司承担，交通按实际车次结算。</p>
+    <div class="k">一 句 话 安 排</div>
+    <h2>13:30 公司楼下集合，打车出发（4 人一台）：<br>走 8.1 km 公园环线，登顶拍集体照，下山去黄山鲁农庄吃饭。</h2>
+    <p>路上不设固定休息点，看状态随机歇，时间留得宽，慢慢走。全天活动产生的费用由公司承担，交通按实际车次结算。</p>
   </div>
 
   <div class="facts">
-    <div class="fact"><div class="k">出发时间</div><div class="v">13:00</div></div>
-    <div class="fact"><div class="k">方案一里程</div><div class="v">10.91<small>km</small></div></div>
-    <div class="fact"><div class="k">方案二里程</div><div class="v">8.1<small>km</small></div></div>
+    <div class="fact"><div class="k">出发时间</div><div class="v">13:30</div></div>
+    <div class="fact"><div class="k">里程</div><div class="v">8.1<small>km</small></div></div>
+    <div class="fact"><div class="k">累计爬升</div><div class="v">250<small>m</small></div></div>
     <div class="fact"><div class="k">当天降水概率</div><div class="v">30–40<small>%</small></div></div>
   </div>
 
-  <!-- 01 两套方案 -->
+  <!-- 01 路线 -->
   <section>
-    <div class="sechead"><span class="no">01</span><h2>两套方案</h2><span class="hint">同一天、同一时间出发</span></div>
+    <div class="sechead"><span class="no">01</span><h2>路线与时间</h2><span class="hint">东门进出，一个闭环</span></div>
 
-    <table>
-      <thead><tr><th>对比</th><th>方案一</th><th>方案二</th></tr></thead>
-      <tbody>
-        <tr><td>走法</td><td>蝴蝶洲侧上山环线</td><td>东门公园环线</td></tr>
-        <tr><td>里程 / 爬升</td><td class="num">10.91 km ／ +597 m</td><td class="num">8.1 km ／ +250 m</td></tr>
-        <tr><td>内容</td><td>只爬山，登顶拍集体照</td><td>爬山 ＋ 搭建挑战 ＋ 剥柚子</td></tr>
-        <tr><td>晚餐</td><td>遇见湘（离蝴蝶洲公园近）</td><td>黄山鲁农庄（离东门 0.9 km）</td></tr>
-        <tr><td>回起点</td><td class="num">约 18:10</td><td class="num">约 17:20</td></tr>
-      </tbody>
-    </table>
-
-    <h3 style="margin:22px 0 8px; font-size:15px">方案一 · 10.91 km 长线（纯爬山）</h3>
-    <div class="card shop shop--yx opt" data-group="plan" data-value="A" data-label="方案一：10.91 km 长线纯爬山（晚餐遇见湘）">
+    <div class="card shop">
       <div class="body">
-        <div class="rtitle"><h3>蝴蝶洲上山 · 绕山一整圈</h3><span class="tag">强度大</span></div>
-        <p class="rdesc">起点就在进港大道（S358）旁，左手边上山。绕山走一整圈回到原地，中间不插活动，节奏就是走。</p>
-        <div class="row"><span class="k">实际数据</span><span class="v">10.91 km · 累计爬升 597 m · 最高 290 m</span></div>
-        <div class="row"><span class="k">实走耗时</span><span class="v warn">4 小时 10 分（均速 2.6 km/h，单人）</span></div>
-        <div class="row"><span class="k">团队预估</span><span class="v">4 小时 25 分（轨迹 4 小时 10 分 ＋ 登顶拍照 15 分钟）</span></div>
-        <div class="row"><span class="k">晚饭</span><span class="v ok">下山后步行去遇见湘</span></div>
-      </div>
-      <figure class="routemap shot"><a href="img/route-a-big.jpg?v=20261218b" target="_blank" rel="noopener"><img src="img/route-a.webp?v=20261218b" width="720" height="768" alt="10.91 公里轨迹（作者实走）：蝴蝶洲侧起点上，绕山整圈回起点" loading="eager" decoding="async"></a><figcaption>10.91 公里轨迹（作者实走）：蝴蝶洲侧起点上，绕山整圈回起点 · 点图可放大</figcaption></figure>
-      <div class="tl">
-        <div class="tli"><div class="t">13:00</div><div class="d">公司楼下集合，打车出发，4 人一台车</div></div>
-        <div class="tli"><div class="t">13:40</div><div class="d">蝴蝶洲侧起点集合，清点人数、发水</div></div>
-        <div class="tli"><div class="t">13:45</div><div class="d">起步上山，一路缓坡，边走边看</div></div>
-        <div class="tli"><div class="t">15:50</div><div class="d">登顶（最高点 290 m），拍集体照、合照 15 分钟</div></div>
-        <div class="tli"><div class="t">16:10</div><div class="d">继续走环线下山，后半段有起伏，按队形走</div></div>
-        <div class="tli key"><div class="t">18:10</div><div class="d">回到起点，集合清点人数</div></div>
-        <div class="tli"><div class="t">18:20</div><div class="d">步行去遇见湘（离蝴蝶洲公园近，走几分钟）</div></div>
-        <div class="tli"><div class="t">18:30</div><div class="d">开饭（餐已提前订好，到店直接上菜）</div></div>
-      </div>
-    </div>
-
-    <h3 style="margin:22px 0 8px; font-size:15px">方案二 · 8.1 km 公园环线（＋两个小活动）</h3>
-    <div class="card shop shop--nz opt" data-group="plan" data-value="B" data-label="方案二：8.1 km 环线 + 搭建 & 剥柚子（晚餐黄山鲁农庄）">
-      <div class="body">
-        <div class="rtitle"><h3>东门进出 · 8.1 km 环线</h3><span class="tag">强度适中</span></div>
+        <div class="rtitle"><h3>东门进出 · 8.1 km 公园环线</h3><span class="tag">强度适中</span></div>
         <p class="rdesc">上山走公园路线，沿湖边大路经白水湖、映趣亭上到龙首峰；下山走山路台阶，绕回东门，是个闭环。</p>
         <div class="row"><span class="k">总距离 / 爬升</span><span class="v">8.1 km · +250 m</span></div>
         <div class="row"><span class="k">上山（大路）</span><span class="v">东门 → 白水湖 → 映趣亭 → 龙首峰</span></div>
         <div class="row"><span class="k">下山（山路）</span><span class="v warn">龙首峰 → 山路台阶 → 东门</span></div>
         <div class="row"><span class="k">休息安排</span><span class="v">不设固定休息点，路上看状态随机歇</span></div>
         <div class="row"><span class="k">晚饭</span><span class="v ok">下山 → 黄山鲁农庄（0.9 km）</span></div>
-        <ul class="steps">
-          <li><b>沿途</b>白水湖（湖边平路）、映趣亭（白墙红瓦，看明珠湾大桥）、龙首峰观景台（295 m，看狮子洋与虎门大桥，旁边有卫生间）。</li>
-          <li><b>两个活动</b>登顶拍完集体照下山，到农庄先玩搭建挑战，再玩剥柚子大战，各 25 分钟，玩完直接开饭。</li>
+        <ul style="margin:10px 0 0; padding-left:18px; font-size:12.5px; color:var(--ink-2); line-height:1.7">
+          <li>白水湖：湖边平路，边走边看。</li>
+          <li>映趣亭：白墙红瓦，看明珠湾大桥，适合歇脚。</li>
+          <li>龙首峰观景台：295 m，看狮子洋与虎门大桥，旁边有卫生间。</li>
         </ul>
       </div>
-      <figure class="routemap shot"><a href="img/route-b-big.jpg?v=20261218b" target="_blank" rel="noopener"><img src="img/route-b.webp?v=20261218b" width="594" height="720" alt="8.1 公里公园环线：东门进出，上山走湖边大路经白水湖、映趣亭，下山走山路台阶" loading="eager" decoding="async"></a><figcaption>8.1 公里公园环线：东门进出，上山走湖边大路经白水湖、映趣亭，下山走山路台阶 · 点图可放大</figcaption></figure>
+      <figure class="routemap shot"><a href="img/route-b-big.jpg?v=20261218c" target="_blank" rel="noopener"><img src="img/route-b.webp?v=20261218c" width="594" height="720" alt="8.1 公里公园环线：东门进出，上山走湖边大路经白水湖、映趣亭，下山走山路台阶" loading="eager" decoding="async"></a><figcaption>8.1 公里公园环线：东门进出，上山走湖边大路经白水湖、映趣亭，下山走山路台阶 · 点图可放大</figcaption></figure>
       <div class="tl">
-        <div class="tli"><div class="t">13:00</div><div class="d">公司楼下集合，打车出发，4 人一台车</div></div>
-        <div class="tli"><div class="t">13:40</div><div class="d">东门山上闸口停车场集合，清点人数、发水</div></div>
-        <div class="tli"><div class="t">13:50</div><div class="d">进园，沿湖边大路往白水湖方向走</div></div>
-        <div class="tli"><div class="t">15:10</div><div class="d">映趣亭歇 10 分钟，看明珠湾大桥</div></div>
-        <div class="tli"><div class="t">16:00</div><div class="d">登龙首峰观景台（295 m），拍集体照、合照 15 分钟</div></div>
-        <div class="tli"><div class="t">16:20</div><div class="d">走山路台阶下山，台阶段压慢、注意脚下</div></div>
-        <div class="tli key"><div class="t">17:20</div><div class="d">回东门停车场，集合清点，打车去农庄</div></div>
-        <div class="tli"><div class="t">17:30</div><div class="d">搭建挑战（25 分钟）：筷子 ＋ 胶带，全队一起搭，比高度再比承重</div></div>
-        <div class="tli"><div class="t">17:55</div><div class="d">剥柚子大战（25 分钟）：猜拳、接力、剥净计时，剥完当场分食</div></div>
-        <div class="tli"><div class="t">18:20</div><div class="d">收拾、洗手，进包间坐下</div></div>
-        <div class="tli key"><div class="t">18:30</div><div class="d">开饭（餐已提前订好）</div></div>
+        <div class="tli"><div class="t">13:30</div><div class="d">公司楼下集合，打车出发，4 人一台车</div></div>
+        <div class="tli"><div class="t">14:10</div><div class="d">东门山上闸口停车场集合，清点人数、发水</div></div>
+        <div class="tli"><div class="t">14:20</div><div class="d">进园，沿湖边大路往白水湖方向走</div></div>
+        <div class="tli"><div class="t">15:40</div><div class="d">映趣亭歇 10 分钟，看明珠湾大桥</div></div>
+        <div class="tli"><div class="t">16:30</div><div class="d">登龙首峰观景台（295 m），拍集体照、合照 15 分钟</div></div>
+        <div class="tli"><div class="t">16:50</div><div class="d">走山路台阶下山，台阶段压慢、注意脚下</div></div>
+        <div class="tli key"><div class="t">17:50</div><div class="d">回东门停车场，集合清点人数</div></div>
+        <div class="tli"><div class="t">17:55</div><div class="d">打车去黄山鲁农庄（0.9 km，四五分钟）</div></div>
+        <div class="tli key"><div class="t">18:30</div><div class="d">开饭（餐已提前订好，到店直接上菜）</div></div>
       </div>
-      <div class="menu">
-        <h4>两个活动的规则（沿用上次定稿）</h4>
-        <table>
-          <thead><tr><th>项目</th><th>怎么玩 / 怎么判</th></tr></thead>
-          <tbody>
-            <tr><td style="text-align:left"><b>搭建挑战</b><br>25 分钟</td>
-              <td style="text-align:left">每队一次性筷子 1 包、透明胶带 2 卷；全队一起商量、一起搭，不分工；时间到立即停手。先量高度，再在结构顶上逐级加 500 mL 矿泉水，每加一瓶静置 5 秒不塌可继续，塌了按上一瓶计成绩。</td></tr>
-            <tr><td style="text-align:left"><b>剥柚子</b><br>25 分钟</td>
-              <td style="text-align:left">柚子台离大本营 5 米；跑到台前和裁判猜拳，一把定胜负，赢的剥一块不小于 5 平方厘米的皮就返回换人，输的直接返回换人；柚子剥净、不留白瓤时停表，剥完当场分食。</td></tr>
-            <tr><td style="text-align:left"><b>分队</b></td>
-              <td style="text-align:left">20 人分 4 队、每队 5 人；18 人及以下分 3 队、每队 5—6 人。主持、记分由队内兼任。</td></tr>
-          </tbody>
-        </table>
-        <div class="sum">奖品<b>待定</b>，等这套方案定下来再配。</div>
+      <div class="body" style="padding-top:0">
+        <div class="src">8.1 km 按 3 km/h 上下的走法估，含登顶拍照和歇脚；实际按队伍最慢的人算，时间留得宽。</div>
       </div>
     </div>
   </section>
 
   <!-- 02 晚餐 -->
   <section>
-    <div class="sechead"><span class="no">02</span><h2>晚餐饭店</h2><span class="hint">跟着方案走，各配一家</span></div>
-
-    <div class="card shop shop--yx">
+    <div class="sechead"><span class="no">02</span><h2>晚餐饭店</h2><span class="hint">离东门 0.9 km</span></div>
+    <div class="card shop">
       <div class="body">
-        <h3>遇见湘 · 地道湖南菜<span class="tag amber" style="margin-left:8px">配 方案一</span></h3>
-        <div class="meta">南沙区进港大道 318 号 · 美福花园小区旁<span class="sep">｜</span>订餐电话 19584585868</div>
-        <div class="pgrid">
-          <div class="p"><div class="k">位置</div><div class="v">起点同条路</div></div>
-          <div class="p"><div class="k">规模</div><div class="v">20 人两桌</div></div>
-        </div>
-        <div class="row"><span class="k">菜系</span><span class="v">湘菜，招牌小炒肉、剁椒鱼头、血鸭</span></div>
-        <div class="row"><span class="k">包间</span><span class="v warn">圆桌约 12 位，20 人要开两桌</span></div>
-            <div class="flag ok">离下山点最近 · 出山就能吃 · 菜单见下</div>
-        <div class="menu">
-          
-          <h4 class="mt">饭店环境（包间）</h4>
-          <div class="gallery">
-      <figure class="shot"><a href="img/yx-room-1.webp?v=20261218b" target="_blank" rel="noopener"><img src="img/yx-room-1.webp?v=20261218b" width="540" height="405" alt="包间：圆桌约 12 位，靠墙绿植造景。20 人要开两桌（图源：大众点评）" loading="eager" decoding="async"></a><figcaption>包间：圆桌约 12 位，靠墙绿植造景。20 人要开两桌（图源：大众点评）</figcaption></figure>
-      </div>
-          <h4 class="mt">菜单牌实拍</h4>
-        <figure class="menuboard shot"><a href="img/menu-yx-big.jpg?v=20261218b" target="_blank" rel="noopener"><img src="img/menu-yx.webp?v=20261218b" width="600" height="407" alt="菜单牌第 1 页：遇见招牌、特色推介、湖南热炒、预定菜系" loading="eager" decoding="async"></a><figcaption>菜单牌第 1 页：遇见招牌、特色推介、湖南热炒、预定菜系 · <b>点图看大图</b>（可双指放大）</figcaption></figure>
-        <figure class="menuboard shot"><a href="img/menu-yx-2-big.jpg?v=20261218b" target="_blank" rel="noopener"><img src="img/menu-yx-2.webp?v=20261218b" width="600" height="408" alt="菜单牌第 2 页：蒸蒸日上、田园时蔬、老火靓汤、酒水饮料" loading="eager" decoding="async"></a><figcaption>菜单牌第 2 页：蒸蒸日上、田园时蔬、老火靓汤、酒水饮料 · <b>点图看大图</b>（可双指放大）</figcaption></figure>
-        </div>
-        
-      </div>
-    </div>
-
-    <div class="card shop shop--nz">
-      <div class="body">
-        <h3>黄山鲁农庄<span class="tag" style="margin-left:8px">配 方案二</span></h3>
-        <div class="meta">九王庙村石抖街 49 号 102 铺<span class="sep">｜</span>吃顺德、横县农家菜</div>
+        <h3>黄山鲁农庄</h3>
+        <div class="meta">九王庙村石抖街 49 号 102 铺｜吃顺德、横县农家菜</div>
         <div class="pgrid">
           <div class="p"><div class="k">离东门</div><div class="v">0.9 km</div></div>
           <div class="p"><div class="k">包间</div><div class="v">两间打通</div></div>
         </div>
         <div class="row"><span class="k">包间</span><span class="v ok">两间 10 人包间，中间门洞可打通成 20 人</span></div>
         <div class="row"><span class="k">招牌</span><span class="v">牛蹄焖鹅、黄山鲁烧鸡、一鱼多食</span></div>
-        <div class="row"><span class="k">活动场地</span><span class="v warn">院子里能否摆两张桌子玩活动，待踩点确认</span></div>
         <div class="flag ok">离山脚最近 · 菜单见下 · 20 人刚好一间</div>
         <div class="menu">
           
-          <h4 class="mt">饭店环境（包间）</h4>
+          <h4>饭店环境（包间）</h4>
           <div class="gallery">
-      <figure class="shot"><a href="img/nz-room-1.webp?v=20261218b" target="_blank" rel="noopener"><img src="img/nz-room-1.webp?v=20261218b" width="540" height="405" alt="包间：14–16 人圆桌，大理石转盘、皮椅、双电磁炉" loading="eager" decoding="async"></a><figcaption>包间：14–16 人圆桌，大理石转盘、皮椅、双电磁炉</figcaption></figure>
+      <figure class="shot"><a href="img/nz-room-1.webp?v=20261218c" target="_blank" rel="noopener"><img src="img/nz-room-1.webp?v=20261218c" width="540" height="405" alt="包间：14–16 人圆桌，大理石转盘、皮椅、双电磁炉" loading="eager" decoding="async"></a><figcaption>包间：14–16 人圆桌，大理石转盘、皮椅、双电磁炉</figcaption></figure>
       </div>
           <h4 class="mt">菜单牌实拍</h4>
-        <figure class="menuboard shot"><a href="img/menu-nz-big.jpg?v=20261218b" target="_blank" rel="noopener"><img src="img/menu-nz.webp?v=20261218b" width="600" height="337" alt="菜单牌实拍：店内全套价目，菜名、配图、价格都在上面" loading="eager" decoding="async"></a><figcaption>菜单牌实拍：店内全套价目，菜名、配图、价格都在上面 · <b>点图看大图</b>（可双指放大）</figcaption></figure>
+        <figure class="menuboard shot"><a href="img/menu-nz-big.jpg?v=20261218c" target="_blank" rel="noopener"><img src="img/menu-nz.webp?v=20261218c" width="600" height="337" alt="菜单牌实拍：店内全套价目，菜名、配图、价格都在上面" loading="eager" decoding="async"></a><figcaption>菜单牌实拍：店内全套价目，菜名、配图、价格都在上面 · <b>点图看大图</b>（可双指放大）</figcaption></figure>
         </div>
-        
       </div>
     </div>
   </section>
 
-  <!-- 04 天气 -->
+  <!-- 03 天气 -->
   <section>
     <div class="sechead"><span class="no">03</span><h2>天气与要带的东西</h2><span class="hint">12 月 18 日下午</span></div>
 
@@ -416,30 +302,22 @@
     </div>
   </section>
 
-  <!-- 05 费用 -->
+  <!-- 04 费用 -->
   <section>
     <div class="sechead"><span class="no">04</span><h2>费用口径</h2><span class="hint">20 人</span></div>
     <div class="card" style="margin-bottom:0">
       <div class="row" style="border-top:none"><span class="k">打车（往返）</span><span class="v">按实际车次结算，公司承担</span></div>
-      <div class="row"><span class="k">两餐</span><span class="v">到店按实际点菜结算</span></div>
-      <div class="row"><span class="k">方案二活动物资</span><span class="v">约 226.66 元（柚子 2 箱、桌布、湿巾、筷子 4 包、胶带 8 卷、卷尺）</span></div>
-      <div class="row"><span class="k">奖 品</span><span class="v warn">待定</span></div>
+      <div class="row"><span class="k">晚餐</span><span class="v">到店按实际点菜结算</span></div>
     </div>
-    <div class="src" style="margin-top:8px">物资按京东原价；车费与餐费按当天实际发生结算。</div>
+    <div class="src" style="margin-top:8px">车费与餐费按当天实际发生结算。</div>
   </section>
 
-  <!-- 06 请示 -->
+  <!-- 05 请示 -->
   <section>
     <div class="sechead"><span class="no">05</span><h2>请领导批示</h2></div>
     <div class="req">
-      <div class="q" style="margin-bottom:10px">出发时间已定：13:00 公司楼下集合打车；两案开饭时间都定 18:30，全天费用由公司承担</div>
-
-      <h3>一、走哪套方案</h3>
-      <div class="q">选一套，饭店跟着定</div>
-      <div class="optline" data-group="req-plan" data-value="A"><span class="bx"></span>方案一 · 10.9 km 长线纯爬山<span class="sm">晚餐遇见湘</span></div>
-      <div class="optline" data-group="req-plan" data-value="B"><span class="bx"></span>方案二 · 8.1 km 环线 ＋ 两个活动<span class="sm">晚餐黄山鲁农庄</span></div>
-
-      <textarea id="note" placeholder="二、其他意见（可留空）"></textarea>
+      <div class="q">行程已定：13:30 公司楼下集合打车，走 8.1 km 公园环线，18:30 在黄山鲁农庄开饭，全天费用由公司承担，不安排活动。</div>
+      <textarea id="note" placeholder="其他意见（可留空）"></textarea>
     </div>
   </section>
 
@@ -450,7 +328,7 @@
 
 <div class="bar">
   <div class="in">
-    <div class="sum" id="sum">还没勾选 —— 点上面的方案卡片即可</div>
+    <div class="sum" id="sum">13:30 出发 · 8.1 km 环线 · 18:30 黄山鲁农庄开饭</div>
     <button onclick="showSheet()">生成结果</button>
   </div>
 </div>
@@ -470,66 +348,15 @@
 
 <script>
 (function(){
-  var pick = {plan:null};
-  var SHOP = {A:"遇见湘", B:"黄山鲁农庄"};
-
-  function bindGroup(sel, key, mirror){
-    document.querySelectorAll(sel).forEach(function(el){
-      el.addEventListener('click', function(){
-        document.querySelectorAll(sel).forEach(function(x){ x.classList.remove('sel'); });
-        el.classList.add('sel');
-        pick[key] = { value: el.dataset.value, label: el.dataset.label || el.dataset.value };
-        if(mirror){
-          document.querySelectorAll('[data-group="'+mirror+'"]').forEach(function(o){
-            o.classList.toggle('sel', o.dataset.value === pick[key].value);
-          });
-        }
-        render();
-      });
-    });
-  }
-
-  bindGroup('.opt[data-group="plan"]', 'plan', 'req-plan');
-
-  ['req-plan'].forEach(function(g){
-    var key = 'plan';
-    document.querySelectorAll('[data-group="'+g+'"]').forEach(function(o){
-      o.addEventListener('click', function(){
-        document.querySelectorAll('[data-group="'+g+'"]').forEach(function(x){ x.classList.remove('sel'); });
-        o.classList.add('sel');
-        pick[key] = { value: o.dataset.value, label: o.dataset.value };
-        if(key !== 'cup'){
-          document.querySelectorAll('.opt[data-group="'+key+'"]').forEach(function(c){
-            c.classList.toggle('sel', c.dataset.value === o.dataset.value);
-          });
-        }
-        render();
-      });
-    });
-  });
-
-  function planName(v){ return v === 'A' ? '方案一' : v === 'B' ? '方案二' : ''; }
-  function planNote(v){ return v === 'A' ? '10.9 km 长线纯爬山' : v === 'B' ? '8.1 km 环线 + 搭建 & 剥柚子' : ''; }
-  function planText(v){ return planName(v) + ' · ' + planNote(v); }
-
-  function render(){
-    var parts = [];
-    if(pick.plan) parts.push(planText(pick.plan.value) + ' · ' + SHOP[pick.plan.value]);
-    if(pick.plan) parts.push('18:30 开饭');
-    document.getElementById('sum').innerHTML = parts.length
-      ? '已选：<b>' + parts.join(' · ') + '</b>'
-      : '还没勾选 —— 点上面的方案卡片即可';
-  }
-
   window.showSheet = function(){
     var t = [];
-    t.push('【团建安排 · 最终结果】黄山鲁徒步 + 晚餐（2026 年 12 月 18 日 周五）');
+    t.push('【团建安排】黄山鲁 8.1 km 环线 + 晚餐（2026 年 12 月 18 日 周五）');
     t.push('');
-    t.push('出发：13:00 公司楼下集合，打车 4 人一台，全天费用公司承担');
-    t.push('方案：' + (pick.plan ? planName(pick.plan.value) + '（' + planNote(pick.plan.value) + '）' : '待定'));
-    t.push('晚餐：' + (pick.plan ? SHOP[pick.plan.value] : '待定'));
-    t.push('开饭：18:30');
-    t.push('奖品：待定');
+    t.push('出发：13:30 公司楼下集合，打车 4 人一台，全天费用公司承担');
+    t.push('路线：东门进出 8.1 km 环线，上山走白水湖—映趣亭—龙首峰，下山走山路台阶');
+    t.push('用时：14:20 起步，17:50 回东门，路上不设固定休息点');
+    t.push('晚餐：黄山鲁农庄（离东门 0.9 km），18:30 开饭');
+    t.push('活动：不安排');
     var note = (document.getElementById('note').value || '').trim();
     if(note) t.push('其他意见：' + note);
     t.push('');
